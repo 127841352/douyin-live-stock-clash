@@ -1,0 +1,226 @@
+{
+  "liveInfo": {
+    "roomNum": "516466932480",
+    "roomId": "7381234567890123456",
+    "uniqueId": "7381234567890123457",
+    "avatar": "https://p3.douyinpic.com/aweme/100x100/host.jpeg",
+    "cover": "https://p3.douyinpic.com/aweme/100x100/cover.jpeg",
+    "nickname": "多空导播",
+    "title": "多空大乱斗 24H",
+    "status": 2
+  },
+  "messagesBatch": [
+    {
+      "id": "7451234567890123456",
+      "method": "WebcastChatMessage",
+      "user": {
+        "id": "MS4wLjABAAAA_shortking",
+        "name": "短线小王子",
+        "avatar": "https://p3.douyinpic.com/aweme/100x100/sk.jpeg",
+        "gender": 1
+      },
+      "content": "1 拉升",
+      "rtfContent": [{ "type": 1, "text": "1 拉升" }]
+    },
+    {
+      "id": "7451234567890123457",
+      "method": "WebcastMemberMessage",
+      "user": {
+        "id": "MS4wLjABAAAA_retailA",
+        "name": "盘手甲",
+        "avatar": "https://p3.douyinpic.com/aweme/100x100/ra.jpeg",
+        "gender": 2
+      },
+      "action": 1,
+      "content": "进入直播间",
+      "room": { "audienceCount": "342" }
+    },
+    {
+      "id": "7451234567890123458",
+      "method": "WebcastLikeMessage",
+      "user": {
+        "id": "MS4wLjABAAAA_liker",
+        "name": "点赞狂魔",
+        "avatar": "https://p3.douyinpic.com/aweme/100x100/lk.jpeg",
+        "gender": 1
+      },
+      "content": "为主播点赞了(15)",
+      "room": { "likeCount": "128450" }
+    },
+    {
+      "id": "7451234567890123459",
+      "method": "WebcastGiftMessage",
+      "user": {
+        "id": "MS4wLjABAAAA_hotmoney",
+        "name": "猛将大哥",
+        "avatar": "https://p3.douyinpic.com/aweme/100x100/hm.jpeg",
+        "gender": 1
+      },
+      "gift": {
+        "id": "5655",
+        "name": "小心心",
+        "price": 1,
+        "type": 1,
+        "desc": "送出小心心",
+        "icon": "https://p11-webcast.douyinpic.com/img/heart.png",
+        "count": "3",
+        "groupId": "1788517960999",
+        "repeatEnd": 0
+      }
+    },
+    {
+      "id": "7451234567890123460",
+      "method": "WebcastGiftMessage",
+      "user": {
+        "id": "MS4wLjABAAAA_hotmoney",
+        "name": "猛将大哥",
+        "avatar": "https://p3.douyinpic.com/aweme/100x100/hm.jpeg",
+        "gender": 1
+      },
+      "gift": {
+        "id": "5655",
+        "name": "小心心",
+        "price": 1,
+        "type": 1,
+        "desc": "送出小心心",
+        "icon": "https://p11-webcast.douyinpic.com/img/heart.png",
+        "count": "10",
+        "groupId": "1788517960999",
+        "repeatEnd": 0
+      }
+    },
+    {
+      "id": "7451234567890123461",
+      "method": "WebcastGiftMessage",
+      "user": {
+        "id": "MS4wLjABAAAA_hotmoney",
+        "name": "猛将大哥",
+        "avatar": "https://p3.douyinpic.com/aweme/100x100/hm.jpeg",
+        "gender": 1
+      },
+      "gift": {
+        "id": "5655",
+        "name": "小心心",
+        "price": 1,
+        "type": 1,
+        "desc": "送出小心心",
+        "icon": "https://p11-webcast.douyinpic.com/img/heart.png",
+        "count": "10",
+        "groupId": "1788517960999",
+        "repeatEnd": 1
+      }
+    },
+    {
+      "id": "7451234567890123462",
+      "method": "WebcastSocialMessage",
+      "user": {
+        "id": "MS4wLjABAAAA_fan1",
+        "name": "新粉丝",
+        "avatar": "https://p3.douyinpic.com/aweme/100x100/fan.jpeg",
+        "gender": 0
+      },
+      "content": "关注了主播",
+      "social": {
+        "action": 1,
+        "target": "7381234567890123456",
+        "type": "0"
+      }
+    },
+    {
+      "id": "7451234567890123463",
+      "method": "WebcastSocialMessage",
+      "user": {
+        "id": "MS4wLjABAAAA_fan2",
+        "name": "分享达人",
+        "avatar": "https://p3.douyinpic.com/aweme/100x100/share.jpeg",
+        "gender": 2
+      },
+      "content": "分享了直播间",
+      "social": {
+        "action": 3,
+        "target": "7381234567890123456",
+        "type": "0"
+      }
+    },
+    {
+      "id": "7451234567890123464",
+      "method": "WebcastFansclubMessage",
+      "user": {
+        "id": "MS4wLjABAAAA_vip",
+        "name": "铁粉老张",
+        "gender": 1
+      },
+      "content": "粉丝团升级至8级"
+    },
+    {
+      "id": "7451234567890123465",
+      "method": "WebcastRoomUserSeqMessage",
+      "room": { "audienceCount": "356", "totalUserCount": "18920" }
+    }
+  ],
+  "v2EdgeCasesBatch": [
+    {
+      "id": "7451234567890123701",
+      "method": "WebcastChatMessage",
+      "user": {
+        "id": "101652211699",
+        "secUid": "MS4wLjABAAAA_dycast_dual",
+        "name": "双ID铁粉",
+        "followStatus": 2,
+        "payGrade": 18,
+        "fansClub": { "name": "多空团", "level": 4, "status": 1, "anchorId": "88888888" },
+        "badges": ["V"]
+      },
+      "content": "2 空头砸盘"
+    },
+    {
+      "id": "7451234567890123702",
+      "method": "WebcastMemberMessage",
+      "user": { "id": "MS4wLjABAAAA_mod", "name": "新房管" },
+      "action": 7,
+      "isSetToAdmin": true
+    },
+    {
+      "id": "7451234567890123703",
+      "method": "WebcastChatMessage",
+      "user": { "id": "", "name": "神秘人1" },
+      "content": "1"
+    },
+    {
+      "id": "7451234567890123704",
+      "method": "WebcastChatMessage",
+      "user": { "id": "0", "name": "神秘人2" },
+      "content": "2"
+    },
+    {
+      "id": "7451234567890123705",
+      "method": "WebcastGiftMessage",
+      "user": { "id": "101652211699", "name": "双ID铁粉" },
+      "gift": {
+        "id": "5655",
+        "name": "小心心",
+        "price": 1,
+        "type": 1,
+        "count": "1",
+        "groupCount": 10,
+        "groupId": "1788517969999",
+        "repeatEnd": 0
+      }
+    },
+    {
+      "id": "7451234567890123706",
+      "method": "WebcastGiftMessage",
+      "user": { "id": "101652211699", "name": "双ID铁粉" },
+      "gift": {
+        "id": "5655",
+        "name": "小心心",
+        "price": 1,
+        "type": 1,
+        "count": "3",
+        "groupCount": 10,
+        "groupId": "1788517969999",
+        "repeatEnd": 1
+      }
+    }
+  ]
+}

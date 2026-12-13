@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+*.tsbuildinfo
+.cache/
+
+# Local runtime data, SQLite databases & Chrome CDP login profile/cookies
+data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+
+# Local media assets (kept locally on disk, never committed)
+media/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# OS & editor files
+.DS_Store
+._*
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Logs & test artifacts
+*.log
+npm-debug.log*
+coverage/
+playwright-report/
+test-results/
+
+# Native macOS desktop app bundle & installers
+desktop/*.app/
+desktop/*.dmg

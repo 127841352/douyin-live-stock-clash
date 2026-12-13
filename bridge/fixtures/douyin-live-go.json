@@ -1,0 +1,232 @@
+{
+  "systemOnline": {
+    "type": "system",
+    "event": "live_status",
+    "code": "ROOM_ONLINE",
+    "roomId": "7381234567890123456",
+    "title": "多空大乱斗"
+  },
+  "systemOffline": {
+    "type": "system",
+    "event": "live_status",
+    "code": "ROOM_OFFLINE",
+    "roomId": "7381234567890123456"
+  },
+  "systemEnded": {
+    "type": "system",
+    "event": "live_status",
+    "code": "ROOM_ENDED",
+    "roomId": "7381234567890123456"
+  },
+  "chat": {
+    "method": "WebcastChatMessage",
+    "livename": "主播昵称",
+    "title": "多空大乱斗",
+    "common": { "msgId": "7451234567890123501", "roomId": "7381234567890123456" },
+    "user": {
+      "id": "101652211600",
+      "shortId": "99887766",
+      "nickName": "老王Go",
+      "secUid": "MS4wLjABAAAA_laowang_go",
+      "gender": 1,
+      "followInfo": { "followStatus": 1, "invalidFollowStatus": false },
+      "payGrade": { "level": 32, "totalDiamondCount": 98000 },
+      "fansClub": {
+        "data": {
+          "clubName": "多空团",
+          "level": 9,
+          "userFansClubStatus": 1,
+          "anchorId": "88888888"
+        }
+      },
+      "badgeImageListV2": [
+        {
+          "imageType": 59,
+          "urlList": ["https://p3.douyinpic.com/subscribe_new_yearly.png"],
+          "content": { "alternativeText": "V年" }
+        }
+      ],
+      "userAttr": { "isAdmin": true },
+      "avatarThumb": { "urlListList": ["https://p3.douyinpic.com/aweme/100x100/lwgo.jpeg"] }
+    },
+    "content": "买多"
+  },
+  "member": {
+    "method": "WebcastMemberMessage",
+    "common": { "msgId": "7451234567890123502", "roomId": "7381234567890123456" },
+    "user": {
+      "id": "101652211610",
+      "nickname": "量化小陈",
+      "followInfo": { "followStatus": 1, "invalidFollowStatus": true },
+      "avatarThumb": { "urlList": ["https://p3.douyinpic.com/aweme/100x100/chen.jpeg"] }
+    },
+    "memberCount": 412,
+    "action": 1,
+    "userEnterTipType": 6,
+    "isTopUser": true,
+    "effectConfig": { "type": 1 }
+  },
+  "memberAdminAction": {
+    "method": "WebcastMemberMessage",
+    "common": { "msgId": "7451234567890123590", "roomId": "7381234567890123456" },
+    "user": {
+      "id": "101652211690",
+      "nickName": "新任房管"
+    },
+    "action": 7,
+    "isSetToAdmin": true
+  },
+  "anonymousChat1": {
+    "method": "WebcastChatMessage",
+    "common": { "msgId": "7451234567890123591", "roomId": "7381234567890123456" },
+    "user": {
+      "id": "0",
+      "nickName": "神秘人001",
+      "isAnonymous": true,
+      "mysteryMan": 1
+    },
+    "content": "1"
+  },
+  "anonymousChat2": {
+    "method": "WebcastChatMessage",
+    "common": { "msgId": "7451234567890123592", "roomId": "7381234567890123456" },
+    "user": {
+      "id": "0",
+      "nickName": "神秘人002",
+      "mysteryMan": 2
+    },
+    "content": "2"
+  },
+  "like": {
+    "method": "WebcastLikeMessage",
+    "common": { "msgId": "7451234567890123503", "roomId": "7381234567890123456" },
+    "user": { "id": "101652211610", "nickName": "量化小陈" },
+    "count": 20,
+    "total": 99000
+  },
+  "giftCombo1": {
+    "method": "WebcastGiftMessage",
+    "common": { "msgId": "7451234567890123504", "roomId": "7381234567890123456" },
+    "user": {
+      "id": "101652211620",
+      "nickName": "十倍战神",
+      "secUid": "MS4wLjABAAAA_10x"
+    },
+    "gift": {
+      "id": "2873",
+      "name": "棒棒糖",
+      "type": 1,
+      "diamondCount": 9,
+      "icon": { "urlListList": ["https://p11-webcast.douyinpic.com/img/lollipop.png"] }
+    },
+    "comboCount": 1,
+    "repeatCount": 1,
+    "groupId": "7451999111222333444",
+    "repeatEnd": 0
+  },
+  "giftCombo2": {
+    "method": "WebcastGiftMessage",
+    "common": { "msgId": "7451234567890123505", "roomId": "7381234567890123456" },
+    "user": {
+      "id": "101652211620",
+      "nickName": "十倍战神",
+      "secUid": "MS4wLjABAAAA_10x"
+    },
+    "gift": {
+      "id": "2873",
+      "name": "棒棒糖",
+      "type": 1,
+      "diamondCount": 9
+    },
+    "comboCount": 4,
+    "repeatCount": 4,
+    "groupId": "7451999111222333444",
+    "repeatEnd": 0
+  },
+  "giftComboEnd": {
+    "method": "WebcastGiftMessage",
+    "common": { "msgId": "7451234567890123506", "roomId": "7381234567890123456" },
+    "user": {
+      "id": "101652211620",
+      "nickName": "十倍战神",
+      "secUid": "MS4wLjABAAAA_10x"
+    },
+    "gift": {
+      "id": "2873",
+      "name": "棒棒糖",
+      "type": 1,
+      "diamondCount": 9
+    },
+    "comboCount": 4,
+    "repeatCount": 4,
+    "groupId": "7451999111222333444",
+    "repeatEnd": 1
+  },
+  "giftBundle1": {
+    "method": "WebcastGiftMessage",
+    "common": { "msgId": "7451234567890123595", "roomId": "7381234567890123456" },
+    "user": {
+      "id": "101652211620",
+      "nickName": "十倍战神",
+      "secUid": "MS4wLjABAAAA_10x"
+    },
+    "gift": {
+      "id": "7001",
+      "name": "甜甜圈",
+      "type": 1,
+      "combo": true
+    },
+    "groupCount": 10,
+    "repeatCount": 1,
+    "sendType": 2,
+    "fanTicketCount": 520,
+    "groupId": "7451999111222333999",
+    "repeatEnd": 0
+  },
+  "giftBundleEndCatchup": {
+    "method": "WebcastGiftMessage",
+    "common": { "msgId": "7451234567890123596", "roomId": "7381234567890123456" },
+    "user": {
+      "id": "101652211620",
+      "nickName": "十倍战神",
+      "secUid": "MS4wLjABAAAA_10x"
+    },
+    "gift": {
+      "id": "7001",
+      "name": "甜甜圈",
+      "type": 1,
+      "combo": true
+    },
+    "groupCount": 10,
+    "repeatCount": 3,
+    "sendType": 2,
+    "fanTicketCount": 1560,
+    "groupId": "7451999111222333999",
+    "repeatEnd": 1
+  },
+  "follow": {
+    "method": "WebcastSocialMessage",
+    "common": { "msgId": "7451234567890123507", "roomId": "7381234567890123456" },
+    "user": { "id": "101652211630", "nickName": "新粉盘手" },
+    "action": 1
+  },
+  "share": {
+    "method": "WebcastSocialMessage",
+    "common": { "msgId": "7451234567890123508", "roomId": "7381234567890123456" },
+    "user": { "id": "101652211631", "nickName": "转发达人" },
+    "action": 3
+  },
+  "fansclub": {
+    "method": "WebcastFansclubMessage",
+    "common": { "msgId": "7451234567890123509", "roomId": "7381234567890123456" },
+    "user": { "id": "101652211632", "nickName": "核心铁粉" },
+    "type": 2,
+    "content": "加入了粉丝团"
+  },
+  "roomStats": {
+    "method": "WebcastRoomUserSeqMessage",
+    "common": { "msgId": "7451234567890123510", "roomId": "7381234567890123456" },
+    "total": 528,
+    "totalPvForAnchor": 24100
+  }
+}

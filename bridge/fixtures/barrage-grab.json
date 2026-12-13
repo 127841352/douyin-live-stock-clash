@@ -1,0 +1,87 @@
+{
+  "chat": {
+    "Type": 1,
+    "ProcessName": "chrome",
+    "Data": "{\"MsgId\":7451234567890123456,\"User\":{\"Id\":101652211600,\"IsAdmin\":false,\"IsAnchor\":false,\"ShortId\":12345678,\"DisplayId\":\"dy_trader88\",\"Nickname\":\"华尔街之韭\",\"Level\":12,\"PayLevel\":23,\"FollowStatus\":1,\"Gender\":1,\"HeadImgUrl\":\"https://p3.douyinpic.com/aweme/100x100/trader88.jpeg\",\"SecUid\":\"MS4wLjABAAAA_trader88\",\"FansClub\":{\"ClubName\":\"多空团\",\"Level\":6,\"Status\":1,\"AnchorId\":88888888}},\"Content\":\"1 多头拉升\",\"RoomId\":\"7381234567890123456\",\"WebRoomId\":\"516466932480\",\"RoomTitle\":\"多空大乱斗\",\"IsAnonymous\":false,\"Appid\":\"1128\"}"
+  },
+  "chatFallbackFields": {
+    "Type": 1,
+    "ProcessName": "livecompanion",
+    "Data": "{\"MsgId\":7451234567890123499,\"User\":{\"Id\":9007199254740993123,\"NickName\":\"旧字段盘手\",\"AvatarUrl\":\"https://p3.douyinpic.com/aweme/100x100/legacy.jpeg\",\"Gender\":2,\"FollowStatus\":-1},\"Content\":\"1\",\"RoomId\":\"7381234567890123456\"}"
+  },
+  "like": {
+    "Type": 2,
+    "ProcessName": "chrome",
+    "Data": "{\"MsgId\":7451234567890123457,\"User\":{\"Id\":101652211600,\"Nickname\":\"老王\",\"HeadImgUrl\":\"https://p3.douyinpic.com/aweme/100x100/laowang.jpeg\",\"SecUid\":\"MS4wLjABAAAA_laowang\"},\"Content\":\"老王 为主播点了15个赞\",\"Count\":15,\"Total\":128450,\"RoomId\":\"7381234567890123456\"}"
+  },
+  "enter": {
+    "Type": 3,
+    "ProcessName": "chrome",
+    "Data": "{\"MsgId\":7451234567890123458,\"User\":{\"Id\":101652211601,\"Nickname\":\"新来的盘手\",\"HeadImgUrl\":\"https://p3.douyinpic.com/aweme/100x100/newbie.jpeg\",\"FollowStatus\":-1},\"Content\":\"新来的盘手 通过分享来了\",\"CurrentCount\":342,\"Action\":1,\"EnterTipType\":6,\"RoomId\":\"7381234567890123456\"}"
+  },
+  "memberAdminAction": {
+    "Type": 3,
+    "ProcessName": "chrome",
+    "Data": "{\"MsgId\":7451234567890123488,\"User\":{\"Id\":101652211609,\"Nickname\":\"新房管\"},\"Content\":\"主播将 新房管 设为房管\",\"Action\":7,\"IsSetToAdmin\":true,\"RoomId\":\"7381234567890123456\"}"
+  },
+  "anonymousChat1": {
+    "Type": 1,
+    "ProcessName": "chrome",
+    "Data": "{\"MsgId\":7451234567890123491,\"User\":{\"Id\":0,\"Nickname\":\"神秘人A\"},\"Content\":\"1\",\"RoomId\":\"7381234567890123456\"}"
+  },
+  "anonymousChat2": {
+    "Type": 1,
+    "ProcessName": "chrome",
+    "Data": "{\"MsgId\":7451234567890123492,\"User\":{\"Id\":0,\"Nickname\":\"神秘人B\",\"IsAnonymous\":true},\"Content\":\"2\",\"RoomId\":\"7381234567890123456\"}"
+  },
+  "follow": {
+    "Type": 4,
+    "ProcessName": "chrome",
+    "Data": "{\"MsgId\":7451234567890123459,\"User\":{\"Id\":101652211601,\"Nickname\":\"新来的盘手\",\"HeadImgUrl\":\"https://p3.douyinpic.com/aweme/100x100/newbie.jpeg\"},\"Content\":\"新来的盘手 关注了主播\",\"RoomId\":\"7381234567890123456\"}"
+  },
+  "gift": {
+    "Type": 5,
+    "ProcessName": "chrome",
+    "Data": "{\"MsgId\":7451234567890123460,\"User\":{\"Id\":101652211602,\"Nickname\":\"榜一大哥\",\"HeadImgUrl\":\"https://p3.douyinpic.com/aweme/100x100/whale.jpeg\",\"PayLevel\":42,\"SecUid\":\"MS4wLjABAAAA_whale\"},\"Content\":\"榜一大哥 送出了 跑车 x2\",\"GiftId\":5269,\"GiftName\":\"跑车\",\"GroupId\":7451999888777666555,\"GiftCount\":2,\"RepeatCount\":10,\"DiamondCount\":1200,\"Combo\":true,\"ImgUrl\":\"https://p11-webcast.douyinpic.com/img/sportscar.png\",\"ToUser\":null,\"RoomId\":\"7381234567890123456\"}"
+  },
+  "giftBundle": {
+    "Type": 5,
+    "ProcessName": "chrome",
+    "Data": "{\"MsgId\":7451234567890123471,\"User\":{\"Id\":101652211602,\"Nickname\":\"榜一大哥\",\"SecUid\":\"MS4wLjABAAAA_whale\"},\"GiftId\":5301,\"GiftName\":\"墨镜\",\"GroupId\":7451999888777666556,\"GiftCount\":2,\"GroupCount\":10,\"RepeatCount\":2,\"DiamondCount\":0,\"Combo\":true,\"RoomId\":\"7381234567890123456\"}"
+  },
+  "giftZeroDelta": {
+    "Type": 5,
+    "ProcessName": "chrome",
+    "Data": "{\"MsgId\":7451234567890123470,\"User\":{\"Id\":101652211602,\"Nickname\":\"榜一大哥\"},\"GiftId\":5269,\"GiftName\":\"跑车\",\"GroupId\":7451999888777666555,\"GiftCount\":0,\"RepeatCount\":10,\"DiamondCount\":1200,\"Combo\":true,\"RoomId\":\"7381234567890123456\"}"
+  },
+  "roomStats": {
+    "Type": 6,
+    "ProcessName": "chrome",
+    "Data": "{\"MsgId\":7451234567890123461,\"OnlineUserCount\":356,\"TotalUserCount\":18920,\"OnlineUserCountStr\":\"356\",\"TotalUserCountStr\":\"1.8万\",\"RoomId\":\"7381234567890123456\"}"
+  },
+  "fansclubJoin": {
+    "Type": 7,
+    "ProcessName": "chrome",
+    "Data": "{\"MsgId\":7451234567890123462,\"User\":{\"Id\":101652211603,\"Nickname\":\"铁粉\"},\"Type\":2,\"Level\":1,\"Content\":\"铁粉 加入了粉丝团\",\"RoomId\":\"7381234567890123456\"}"
+  },
+  "fansclubUpgrade": {
+    "Type": 7,
+    "ProcessName": "chrome",
+    "Data": "{\"MsgId\":7451234567890123469,\"User\":{\"Id\":101652211603,\"Nickname\":\"铁粉\"},\"Type\":1,\"Level\":5,\"Content\":\"铁粉 粉丝团升至5级\",\"RoomId\":\"7381234567890123456\"}"
+  },
+  "share": {
+    "Type": 8,
+    "ProcessName": "chrome",
+    "Data": "{\"MsgId\":7451234567890123463,\"User\":{\"Id\":101652211603,\"Nickname\":\"铁粉\"},\"ShareType\":112,\"RoomId\":\"7381234567890123456\"}"
+  },
+  "liveEnd": {
+    "Type": 9,
+    "ProcessName": "chrome",
+    "Data": "{\"MsgId\":7451234567890123464,\"RoomId\":\"7381234567890123456\",\"RoomTitle\":\"多空大乱斗\"}"
+  },
+  "companionOpen": {
+    "Type": 101,
+    "ProcessName": "livecompanion",
+    "Data": "{\"MsgId\":7451234567890123465,\"RoomId\":\"7381234567890123456\",\"RoomTitle\":\"早盘开盘\"}"
+  }
+}

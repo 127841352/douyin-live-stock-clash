@@ -1,0 +1,59 @@
+{
+  "name": "livestock-arena",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "抖音直播 弹幕游戏 股票大作战 — 9:16 竖屏弹幕互动 K 线对战小游戏",
+  "keywords": [
+    "douyin",
+    "livestream",
+    "danmaku",
+    "interactive-game",
+    "kline",
+    "obs",
+    "websocket",
+    "react",
+    "typescript",
+    "抖音直播",
+    "弹幕游戏",
+    "股票大作战"
+  ],
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "type": "module",
+  "workspaces": [
+    "shared",
+    "server",
+    "bridge",
+    "client"
+  ],
+  "scripts": {
+    "build:shared": "npm run build -w @livestock/shared",
+    "build": "npm run build -w @livestock/shared && npm run build -w @livestock/bridge && npm run build -w @livestock/server && npm run build -w @livestock/client",
+    "clean": "node scripts/clean.mjs",
+    "dev:server": "npm run dev -w @livestock/server",
+    "dev:bridge": "npm run dev -w @livestock/bridge",
+    "dev:client": "npm run dev -w @livestock/client",
+    "dev": "npm run build:shared && concurrently -n server,client -c cyan,magenta \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:all": "npm run build:shared && concurrently -n server,bridge,client -c cyan,yellow,magenta \"npm run dev:server\" \"npm run dev:bridge\" \"npm run dev:client\"",
+    "start": "node server/dist/index.js",
+    "start:all": "concurrently -n server,bridge -c cyan,yellow \"node server/dist/index.js\" \"node bridge/dist/cli.js\"",
+    "test:shared": "npm run test -w @livestock/shared",
+    "test:server": "npm run test -w @livestock/server",
+    "test:bridge": "npm run test -w @livestock/bridge",
+    "test:client": "npm run test -w @livestock/client",
+    "test:stress": "npm run build:shared && npx --workspace @livestock/server vitest run src/stressLoad.test.ts",
+    "test": "npm run build:shared && npm run test:shared && npm run test:server && npm run test:bridge && npm run test:client",
+    "typecheck": "npm run build:shared && npm run typecheck -w @livestock/bridge && npm run typecheck -w @livestock/server && npm run typecheck -w @livestock/client && tsc --noEmit --target ES2022 --module NodeNext --moduleResolution NodeNext --strict --skipLibCheck shared/src/*.test.ts bridge/src/*.test.ts server/src/*.test.ts",
+    "desktop:build": "bash desktop/build-macos-app.sh",
+    "desktop:open": "open desktop/能量大乱斗舞台.app"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "concurrently": "^9.1.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.7"
+  }
+}

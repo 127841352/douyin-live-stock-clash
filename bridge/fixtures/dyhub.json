@@ -1,0 +1,255 @@
+{
+  "controlHello": {
+    "type": "__hello",
+    "roomId": "708764876300",
+    "types": ["chat", "gift", "member", "like", "follow", "room", "roomStatus"],
+    "ts": 1788517960528
+  },
+  "controlConnecting": {
+    "type": "__connecting",
+    "roomId": "708764876300",
+    "ts": 1788517960600
+  },
+  "controlConnected": {
+    "type": "__connected",
+    "roomId": "708764876300",
+    "room": { "title": "多空大乱斗", "status": 2 },
+    "ts": 1788517960900
+  },
+  "controlError": {
+    "type": "__error",
+    "roomId": "708764876300",
+    "error": "CDP target closed unexpectedly",
+    "ts": 1788517961500
+  },
+  "chat": {
+    "id": "7681626144000791846",
+    "roomId": "708764876300",
+    "platform": "douyin",
+    "type": "chat",
+    "ts": 1788517960528,
+    "receivedAt": 1788517960540,
+    "user": {
+      "id": "101652211600",
+      "nickname": "田💕心",
+      "avatar": "https://p3.douyinpic.com/aweme/100x100/tx.jpeg",
+      "secUid": "MS4wLjABAAAA_tx",
+      "followStatus": 2,
+      "payLevel": 23,
+      "badges": ["V年", "房管勋章"],
+      "fansClub": { "name": "多空团", "level": 12, "status": 1, "anchorId": "88888888" }
+    },
+    "data": { "content": "1 多头冲", "sticker": false }
+  },
+  "member": {
+    "id": "7681626144000791847",
+    "roomId": "708764876300",
+    "platform": "douyin",
+    "type": "member",
+    "ts": 1788517960600,
+    "user": {
+      "id": "101652211601",
+      "nickname": "早盘节奏王",
+      "avatar": "https://p3.douyinpic.com/aweme/100x100/sb.jpeg",
+      "fansClub": { "name": "多空团", "level": 5, "status": 2, "anchorId": "88888888" }
+    },
+    "data": { "memberCount": 342, "action": 1 }
+  },
+  "memberAdminAction": {
+    "id": "7681626144000791899",
+    "roomId": "708764876300",
+    "platform": "douyin",
+    "type": "member",
+    "ts": 1788517960650,
+    "user": { "id": "101652211609", "nickname": "新房管" },
+    "data": { "action": 7, "isSetToAdmin": true }
+  },
+  "anonymousChat1": {
+    "id": "7681626144000791901",
+    "roomId": "708764876300",
+    "platform": "douyin",
+    "type": "chat",
+    "ts": 1788517960660,
+    "user": { "id": "0", "nickname": "神秘人甲", "isAnonymous": true },
+    "data": { "content": "1" }
+  },
+  "anonymousChat2": {
+    "id": "7681626144000791902",
+    "roomId": "708764876300",
+    "platform": "douyin",
+    "type": "chat",
+    "ts": 1788517960670,
+    "user": { "id": "", "nickname": "神秘人乙" },
+    "data": { "content": "2" }
+  },
+  "like": {
+    "id": "7681626144000791848",
+    "roomId": "708764876300",
+    "platform": "douyin",
+    "type": "like",
+    "ts": 1788517960700,
+    "user": {
+      "id": "101652211601",
+      "nickname": "早盘节奏王"
+    },
+    "data": { "count": 15, "total": 128450 }
+  },
+  "giftCombo1": {
+    "id": "7681626144000791849",
+    "roomId": "708764876300",
+    "platform": "douyin",
+    "type": "gift",
+    "ts": 1788517961000,
+    "user": {
+      "id": "101652211602",
+      "nickname": "榜一大哥",
+      "avatar": "https://p3.douyinpic.com/aweme/100x100/boss.jpeg",
+      "payLevel": 45
+    },
+    "data": {
+      "giftId": "5269",
+      "giftName": "跑车",
+      "giftIcon": "https://p11-webcast.douyinpic.com/img/car.png",
+      "diamondCount": 1200,
+      "repeatCount": 2,
+      "comboCount": 2,
+      "groupCount": 1,
+      "repeatEnd": false,
+      "groupId": "1788517960001",
+      "combo": true
+    }
+  },
+  "giftCombo2": {
+    "id": "7681626144000791850",
+    "roomId": "708764876300",
+    "platform": "douyin",
+    "type": "gift",
+    "ts": 1788517961300,
+    "user": {
+      "id": "101652211602",
+      "nickname": "榜一大哥",
+      "avatar": "https://p3.douyinpic.com/aweme/100x100/boss.jpeg",
+      "payLevel": 45
+    },
+    "data": {
+      "giftId": "5269",
+      "giftName": "跑车",
+      "giftIcon": "https://p11-webcast.douyinpic.com/img/car.png",
+      "diamondCount": 1200,
+      "repeatCount": 5,
+      "comboCount": 5,
+      "groupCount": 1,
+      "repeatEnd": false,
+      "groupId": "1788517960001",
+      "combo": true
+    }
+  },
+  "giftComboEnd": {
+    "id": "7681626144000791851",
+    "roomId": "708764876300",
+    "platform": "douyin",
+    "type": "gift",
+    "ts": 1788517961600,
+    "user": {
+      "id": "101652211602",
+      "nickname": "榜一大哥",
+      "avatar": "https://p3.douyinpic.com/aweme/100x100/boss.jpeg",
+      "payLevel": 45
+    },
+    "data": {
+      "giftId": "5269",
+      "giftName": "跑车",
+      "giftIcon": "https://p11-webcast.douyinpic.com/img/car.png",
+      "diamondCount": 1200,
+      "repeatCount": 5,
+      "comboCount": 5,
+      "groupCount": 1,
+      "repeatEnd": true,
+      "groupId": "1788517960001",
+      "combo": true
+    }
+  },
+  "giftBundle1": {
+    "id": "7681626144000791910",
+    "roomId": "708764876300",
+    "platform": "douyin",
+    "type": "gift",
+    "ts": 1788517961700,
+    "user": { "id": "101652211602", "nickname": "榜一大哥" },
+    "data": {
+      "giftId": "5655",
+      "giftName": "小心心",
+      "diamondCount": 1,
+      "repeatCount": 1,
+      "groupCount": 10,
+      "repeatEnd": false,
+      "groupId": "1788517969002",
+      "sendType": 2,
+      "fanTicketCount": 10,
+      "combo": true
+    }
+  },
+  "giftBundleEndCatchup": {
+    "id": "7681626144000791911",
+    "roomId": "708764876300",
+    "platform": "douyin",
+    "type": "gift",
+    "ts": 1788517961900,
+    "user": { "id": "101652211602", "nickname": "榜一大哥" },
+    "data": {
+      "giftId": "5655",
+      "giftName": "小心心",
+      "diamondCount": 1,
+      "repeatCount": 4,
+      "groupCount": 10,
+      "repeatEnd": true,
+      "groupId": "1788517969002",
+      "sendType": 2,
+      "fanTicketCount": 40,
+      "combo": true
+    }
+  },
+  "follow": {
+    "id": "7681626144000791852",
+    "roomId": "708764876300",
+    "platform": "douyin",
+    "type": "follow",
+    "ts": 1788517962000,
+    "user": { "id": "101652211603", "nickname": "关注小能手" },
+    "data": { "action": 1 }
+  },
+  "shareViaFollow": {
+    "id": "7681626144000791853",
+    "roomId": "708764876300",
+    "platform": "douyin",
+    "type": "follow",
+    "ts": 1788517962100,
+    "user": { "id": "101652211604", "nickname": "拉新大佬" },
+    "data": { "action": 3 }
+  },
+  "fansclub": {
+    "id": "7681626144000791854",
+    "roomId": "708764876300",
+    "platform": "douyin",
+    "type": "fansclub",
+    "ts": 1788517962200,
+    "user": { "id": "101652211605", "nickname": "铁粉一号" },
+    "data": { "level": 3, "action": "upgrade" }
+  },
+  "roomStats": {
+    "id": "7681626144000791855",
+    "roomId": "708764876300",
+    "platform": "douyin",
+    "type": "room",
+    "ts": 1788517962300,
+    "data": { "total": 356, "popularity": 12000, "totalUser": 18920 }
+  },
+  "roomStatusEnded": {
+    "id": "7681626144000791856",
+    "roomId": "708764876300",
+    "platform": "douyin",
+    "type": "roomStatus",
+    "ts": 1788517962400,
+    "data": { "status": "ended", "title": "今日收市" }
+  }
+}

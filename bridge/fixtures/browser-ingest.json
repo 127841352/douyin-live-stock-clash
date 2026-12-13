@@ -1,0 +1,122 @@
+[
+  {
+    "message_type": "join",
+    "msg_id": "7451234567890123601",
+    "room_id": "516466932480",
+    "user_id": "MS4wLjABAAAA_zhang",
+    "numericUid": "101652211688",
+    "secUid": "MS4wLjABAAAA_zhang",
+    "user_nickName": "节奏小张",
+    "user_avatar": "https://p3.douyinpic.com/aweme/100x100/zhang.jpeg",
+    "user_gender": "男",
+    "followStatus": 1,
+    "payGrade": 7,
+    "user_level_value": "7",
+    "fansClubLevel": 2,
+    "fansClubStatus": 1,
+    "fansClubAnchorId": "88888888",
+    "user_fans_light_level_value": "2",
+    "user_fans_light_level_name": "多空团",
+    "user_badges": ["V"],
+    "enterAction": 1,
+    "enter_tip_type": 6,
+    "has_vip_entrance": true
+  },
+  {
+    "message_type": "text",
+    "msg_id": "7451234567890123602",
+    "room_id": "516466932480",
+    "user_id": "MS4wLjABAAAA_zhang",
+    "user_nickName": "节奏小张",
+    "user_avatar": "https://p3.douyinpic.com/aweme/100x100/zhang.jpeg",
+    "user_gender": "男",
+    "user_level_value": "7",
+    "user_fans_light_level_value": "2",
+    "user_fans_light_level_name": "多空团",
+    "content": "1 拉升"
+  },
+  {
+    "message_type": "like",
+    "msg_id": "7451234567890123603",
+    "room_id": "516466932480",
+    "user_id": "MS4wLjABAAAA_li",
+    "user_nickName": "山顶老李",
+    "user_gender": "女",
+    "like_count": "18"
+  },
+  {
+    "message_type": "gift",
+    "msg_id": "7451234567890123604",
+    "room_id": "516466932480",
+    "user_id": "MS4wLjABAAAA_zhang",
+    "user_nickName": "节奏小张",
+    "gift_id": "685",
+    "gift_name": "棒棒糖",
+    "gift_icon": "https://p11-webcast.douyinpic.com/img/lollipop.png",
+    "gift_total_count": "1",
+    "gift_combo_count": "1",
+    "gift_group_id": "7451888000111222333",
+    "gift_repeat_end": false,
+    "message_describe": "节奏小张 送出了 棒棒糖 x1"
+  },
+  {
+    "message_type": "gift",
+    "msg_id": "7451234567890123605",
+    "room_id": "516466932480",
+    "user_id": "MS4wLjABAAAA_zhang",
+    "user_nickName": "节奏小张",
+    "gift_id": "685",
+    "gift_name": "棒棒糖",
+    "gift_icon": "https://p11-webcast.douyinpic.com/img/lollipop.png",
+    "gift_total_count": "3",
+    "gift_combo_count": "3",
+    "gift_group_id": "7451888000111222333",
+    "gift_repeat_end": false,
+    "message_describe": "节奏小张 送出了 棒棒糖 x3"
+  },
+  {
+    "message_type": "gift",
+    "msg_id": "7451234567890123606",
+    "room_id": "516466932480",
+    "user_id": "MS4wLjABAAAA_zhang",
+    "user_nickName": "节奏小张",
+    "gift_id": "685",
+    "gift_name": "棒棒糖",
+    "gift_icon": "https://p11-webcast.douyinpic.com/img/lollipop.png",
+    "gift_total_count": "3",
+    "gift_combo_count": "3",
+    "gift_group_id": "7451888000111222333",
+    "gift_repeat_end": true,
+    "message_describe": "节奏小张 送出了 棒棒糖 x3"
+  },
+  {
+    "message_type": "follow",
+    "msg_id": "7451234567890123607",
+    "room_id": "516466932480",
+    "user_id": "MS4wLjABAAAA_fan",
+    "user_nickName": "新粉丝"
+  },
+  {
+    "message_type": "share",
+    "msg_id": "7451234567890123608",
+    "room_id": "516466932480",
+    "user_id": "MS4wLjABAAAA_fan",
+    "user_nickName": "新粉丝"
+  },
+  {
+    "message_type": "fansclub",
+    "msg_id": "7451234567890123609",
+    "room_id": "516466932480",
+    "user_id": "MS4wLjABAAAA_fan",
+    "user_nickName": "新粉丝",
+    "fansclub_level": "1",
+    "fansclub_action": "JOIN"
+  },
+  {
+    "message_type": "room_stats",
+    "msg_id": "7451234567890123610",
+    "room_id": "516466932480",
+    "online_viewers": "480",
+    "total_viewers": "15200"
+  }
+]
