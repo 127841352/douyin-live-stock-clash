@@ -39,6 +39,16 @@ Includes a broadcast stage page, a host director console, transparent background
 - **Cooldown & Revive**: moving 5 points against your side clears the position and sends you to the delivery cooldown area — tapping likes shortens the timer until instant revive
 - **Likes / Gifts / Follow**: likes charge your team's cannon; gifts add scaled directional push; following grants a one-time `+200` bonus
 
+## Technical Highlights
+
+- **Zero-Video Chrome CDP Collector & Hand-Written Proto3 Decoder**: Connects to Chrome directly via native CDP WebSocket without Puppeteer/Playwright, blocking `flv/m3u8/mp4` media streams before page load (0 Mbps video bandwidth). Decodes Douyin's gzipped binary WebSocket frames with a zero-dependency `BigInt` Proto3 decoder (`~0.03–0.12 ms/frame`), with macOS Keychain/App Nap handling and bounded CDP memory buffers.
+- **60/40 Hybrid Chart Engine**: Combines 12 structured chart patterns (60%) with real-time viewer orders and 7-tier gift pressure (40%). Runs a `250ms` server physics tick (`~0.8 ms` avg) paired with 60fps client Canvas interpolation.
+- **Lazy SQLite Persistence & Anti-Exploit Ledger**: Uses Node 22.5's built-in `node:sqlite` in WAL mode (zero native C++ compilation). Pass-by enters, casual chat, and screen likes stay in bounded memory with zero DB writes until a viewer's first real command; table caps and temporary-credit clawback prevent infinite-revive score farming.
+- **Multi-Core Server & Browser Offloading**: Offloads heavy server work to a `node:worker_threads` pool (`~22 MB` steady JS heap over 11-hour runs); the client uses a Web Worker for WebSocket frame unpacking/coalescing and `OffscreenCanvas` for ambient particles.
+- **Procedural WebAudio Synth & Real-Time FFT Beat Sync**: All game sound effects — including a real-time velocity-tracked charge synth during K-line surges — are synthesized via WebAudio with zero external SFX packs. Custom `bgm/` tracks stream over HTTP `Range` and drive stage visuals through 8-band FFT bass beat detection.
+- **Native macOS Standalone Stage App**: Lightweight Swift (`Cocoa + WKWebView + Metal`) frameless window supporting transparent Alpha, chroma key, 2× Retina scaling, and full 1:1 `1080×1920` window capture even on 1080p landscape monitors.
+- **7-Source Bridge & Automated Tests**: Supports built-in CDP, Tampermonkey userscript, `dyhub`, `douyinLive Go`, `DouyinBarrageGrab`, `dycast`, and a built-in simulator with O(1) LRU dedup, gift combo delta tracking, OCR safety filters, and 476 automated tests across 31 suites.
+
 ## Quick Start
 
 Requires **Node.js >= 22.5** (uses built-in `node:sqlite`, no native C++ build tools needed).
